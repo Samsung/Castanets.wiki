@@ -9,4 +9,4 @@
 * Architecture
 
 **Documentation**
-* Getting Started
+* [Getting Started](https://github.com/Samsung/Castanets/blob/master/README.md)
