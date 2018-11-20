@@ -1,13 +1,13 @@
 # **Castanets Wiki**
 
-About
+**About**
 * License
 * Governance
 * Release Notes
 * Demo
 
-Development
+**Development**
 * Architecture
 
-Documentation
+**Documentation**
 * Getting Started
