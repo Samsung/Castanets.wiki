@@ -4,7 +4,7 @@
 * License
 * Governance
 * Release Notes
-* Demo
+* [Demo](https://github.com/Samsung/Castanets/wiki/Demo)
 
 **Development**
 * Architecture
