@@ -2,7 +2,7 @@
 
 **About**
 * [License](https://github.com/Samsung/Castanets/wiki/License)
-* Governance
+* [Governance](https://github.com/Samsung/Castanets/wiki/Governance)
 * Release Notes
 * [Demo](https://github.com/Samsung/Castanets/wiki/Demo)
 
