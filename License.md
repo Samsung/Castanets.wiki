@@ -27,3 +27,5 @@ Castanets is open source software under the BSD License 2.0. Complete license ca
 > THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 > (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 > OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Third party opensource projects that are used in Castanets follow their own Licenses.
