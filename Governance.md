@@ -5,22 +5,22 @@ Castanets recognizes the following formal roles: Contributor, Reviewer and Maint
 ### Contributor
 
 Castanets Contributor is anyone who wishes to contribute to the project, at any level. Contributors are granted the following rights, to:
-
 * Contribute code, documentation, translations, artwork, etc.;
 * Report defects (bugs) and suggestions for enhancement;
 * Participate in the process of reviewing contributions by others;
 * Initiate and participate in discussions in the mailing lists;
 * Approach any member of the community with matters they believe to be important.
-* Responsibility to abide by decisions, once made. They are welcome to provide new, relevant information to reopen decisions;
-* Responsibility for issues and bugs introduced by one’s own contributions;
-* Responsibility to respect the rules of the community (see below);
-* Responsibility to provide constructive advice whenever participating in discussions and in the review of contributions.
+
+Contributors are required to:
+* Abide by decisions, once made. They are welcome to provide new, relevant information to reopen decisions;
+* Assume responsibility for issues and bugs introduced by one’s own contributions;
+* Respect the rules of the community;
+* Provide constructive advice whenever participating in discussions and in the review of contributions.
 
 ### Reviewer
 
 Castanets Reviewer is a Contributor who is also responsible for the maintenance of Castanets.
 Reviewers have the following rights and responsibilities, in addition to those listed for Contributors:
-
 * Right to set goals for the short and medium terms for the Module being maintained, alongside the Maintainer;
 * Right to exceptionally make more invasive changes to the source code, when required;
 * Right to approve own contribution, after discussing with other Contributors;
@@ -43,8 +43,8 @@ Reviewers and Maintainers not including the person under consideration should di
 
 All community members must abide by rules of common sense, civility and good neighborliness. Frank discussion is welcomed and encouraged with the goal of arriving at the best technical solution possible.
 Discussion about the people participating in development is not welcomed and ad hominem attacks will not be tolerated.
-Community participants must adhere to these simple rules:
 
+Community participants must adhere to these simple rules:
 * Respect and acknowledge all contributions, suggestions and comments from the community;
 * Listen and be open to all opinions, which are subject to open discussion;
 * Help each other and the other Modules;
@@ -54,10 +54,9 @@ Community participants must adhere to these simple rules:
 ## 3. Decision-making in Castanets
 
 Decisions in the Castanets project are made always at the lowest level possible that is applicable for the decision in question. Decision makers always need to keep in mind the rules of community and the Castanets goals and roadmap.
-
 * Individual Contributors are making decisions every time they submit changes in the form of deciding what to implement and how to go about it.
 * Two or more Contributors also make decisions when participating in discussions in the mailing list, on bug or feature reports, in reviewing of commits. Their arguments in why a given decision should be made are part of the consensus that needs to be reached for the decision. At this level, the principle of meritocracy is important, as the opinion of those who have contributed more will be given more weight in the consensus-building.
-* If those Contributors cannot agree and reach consensus on a decision, then A provides for decisions to be made by group of people, avoiding stalemates
+* If those Contributors cannot agree and reach consensus on a decision, then Castanets provides for decisions to be made by group of people, avoiding stalemates
 
 ## 4. Code Review
 
