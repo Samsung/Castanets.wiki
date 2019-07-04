@@ -1,5 +1,5 @@
 
-### Enable GPU features on Castanets. [epic] V1.0
+### Enable GPU features on Castanets. [epic] V1.0, YG
 - Share command buffer & one-copy texture for GPU compositing [task]  
 - WebGL and 2D Canvas support on Castanets [task]
   - Share get buffer from GPU to renderer process. [subtask]
