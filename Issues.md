@@ -1,33 +1,33 @@
 
-### Enable GPU features on Castanets. [epic]
+### Enable GPU features on Castanets. [epic] V1.0
 - Share command buffer & one-copy texture for GPU compositing [task]  
 - WebGL and 2D Canvas support on Castanets [task]
   - Share get buffer from GPU to renderer process. [subtask]
   - Handle shared state. [subtask]
 
-### [Feature] Resource Loader Architecture Design and Optimization for Distributed Web Engine [epic]
+### [Feature] Resource Loader Architecture Design and Optimization for Distributed Web Engine [epic] V.?
 - Network service to run on renderer device [task]
   - The connection between network and renderer process using Unix domain sockets. [subtask]
   - Handle file protocol in renderer-side loading. [subtask]
   - Check cookie and cache policy in renderer-side loading. [subtask]
 - Automatic launch of network service process on renderer device. [task]
 
-### Shared Memory Sync in Multiple Connections Scenario [epic]
+### Shared Memory Sync in Multiple Connections Scenario [epic] V1.0
 
-### MM on Castanets. [epic]
+### MM on Castanets. [epic] V1.0
+ - Audio
 
-### Handle Shared memory [epic]
+### Handle Shared memory [epic] V.?
 - Handle shared memory for font.
 - Handle shared memory for discardable shared memory.
-- Handle shared memory for audio.
 - Handle shared memory for visited links.
 - Handle shared memory for ruleset.
 - Handle shared memory for histogram.
 
-### Service Discovery Manager [epic]
+### Service Discovery Manager [epic] V1.0
 - Migrate SDM from 63 and check if it is working properly with 69. [Task]
 
-### Run on Android [epic]
+### Run on Android, Tizen [epic] V1.0
 - Fix build breaks on Android. [task]
 
 ### Stability [epic]
