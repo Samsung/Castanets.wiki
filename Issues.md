@@ -12,7 +12,7 @@
   - Check cookie and cache policy in renderer-side loading. [subtask]
 - Automatic launch of network service process on renderer device. [task]
 
-### Shared Memory Sync in Multiple Connections Scenario [epic] V1.0 <hyowon>
+### Shared Memory Sync in Multiple Connections Scenario [epic] V1.0 Hyowon
 
 ### MM on Castanets. [epic] V1.0
  - Audio
@@ -30,7 +30,7 @@
 ### Run on Android, Tizen [epic] V1.0
 - Fix build breaks on Android. [task]
 
-### Stability [epic] <hyowon>
+### Stability [epic]
 - Turn on DCHECK. [task]
 - Run unit-tests. [task]
 
