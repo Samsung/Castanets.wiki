@@ -24,7 +24,7 @@
 - Handle shared memory for ruleset.
 - Handle shared memory for histogram.
 
-### Service Discovery Manager [epic] V1.0
+### Service Discovery Manager [epic] V1.0 YoungHa
 - Migrate SDM from 63 and check if it is working properly with 69. [Task]
 
 ### Run on Android, Tizen [epic] V1.0
@@ -34,7 +34,7 @@
 - Turn on DCHECK. [task]
 - Run unit-tests. [task]
 
-### Infra(Github) [epic]
+### Infra(Github) [epic] Seikwon
 - Build bots.
   - Daily binary for Android
   - Daily binary for PC
