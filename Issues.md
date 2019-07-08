@@ -5,7 +5,7 @@
   - Share get buffer from GPU to renderer process. [subtask]
   - Handle shared state. [subtask]
 
-### [Feature] Resource Loader Architecture Design and Optimization for Distributed Web Engine [epic] V.?
+### [Feature] Resource Loader Architecture Design and Optimization for Distributed Web Engine [epic] V.? Joonghun
 - Network service to run on renderer device [task]
   - The connection between network and renderer process using Unix domain sockets. [subtask]
   - Handle file protocol in renderer-side loading. [subtask]
