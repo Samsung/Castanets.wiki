@@ -1,5 +1,5 @@
 
-### Enable GPU features on Castanets. [epic] V1.0, YG
+### Enable GPU features on Castanets. [epic] V1.0, YG, Sunwoo
 - Share command buffer & one-copy texture for GPU compositing [task]  
 - WebGL and 2D Canvas support on Castanets [task]
   - Share get buffer from GPU to renderer process. [subtask]
@@ -14,7 +14,7 @@
 
 ### Shared Memory Sync in Multiple Connections Scenario [epic] V1.0 Hyowon
 
-### MM on Castanets. [epic] V1.0
+### MM on Castanets. [epic] V1.0 Sunwoo
  - Audio
 
 ### Handle Shared memory [epic] V.?
