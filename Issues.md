@@ -27,7 +27,7 @@
 ### Service Discovery Manager [epic] V1.0 YoungHa
 - Migrate SDM from 63 and check if it is working properly with 69. [Task]
 
-### Run on Android, Tizen [epic] V1.0
+### Run on Android, Tizen [epic] V1.0 SRI-B
 - Fix build breaks on Android. [task]
 
 ### Stability [epic]
